@@ -1,0 +1,15 @@
+{
+  "name": "M&A Hub - Vietnam Business Exchange",
+  "description": "Nền tảng giao dịch M&A chuyên nghiệp, giúp kết nối doanh nghiệp, nhà đầu tư và các đơn vị tư vấn một cách an toàn và bảo mật.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Secure Data Room",
+    "KYC Verification",
+    "AI Deal Matching",
+    "Real-time Negotiation"
+  ]
+}
